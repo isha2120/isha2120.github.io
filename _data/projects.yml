@@ -1,0 +1,50 @@
+# One entry per homepage tile.
+# section: Internships, Projects or Assignments
+# sort: YYYY-MM of the most recent month, used to list newest first within a section
+# page: write-up page on this site; url: used instead when the tile links elsewhere
+
+- section: Internships
+  title: On-Chip Resonant Gate Driver with Charge Recycling
+  dates: May 2026 – Oct 2026
+  sort: 2026-10
+  context: Research Intern, LP-CAS, IIT Gandhinagar · Prof. Madhav Pathak
+  summary: An on-chip resonant gate driver for a low-side NMOS in 180 nm CMOS, achieving 8.05× lower power and a 6.55× faster gate rise than a totem-pole driver.
+  page: /projects/resonant-gate-driver/
+  button: Read more →
+
+- section: Projects
+  title: Floating-Point SRAM Compute-in-Memory Macro (28 nm)
+  dates: Oct 2026 – Nov 2026
+  sort: 2026-11
+  context: Prof. Joycee Mekie, IIT Gandhinagar
+  summary: Transistor-level replication of a 28 nm BF16 floating-point SRAM-CIM macro (IEEE TVLSI 2026), with 9T/10T shiftable bitcells and a 5-step MAC pipeline.
+  page: /projects/fp-sram-cim/
+  button: Read more →
+
+- section: Projects
+  title: Closed-Loop Synchronous Buck Converter
+  dates: Jan 2026 – Apr 2026
+  sort: 2026-04
+  context: Prof. Madhav Pathak, IIT Gandhinagar
+  summary: A 48 V to 12 V synchronous buck converter in CCM with a bootstrap gate driver and Type III compensation, reaching 93% efficiency at 100 kHz.
+  page: /projects/buck-converter/
+  button: Read more →
+
+- section: Projects
+  title: Analog Music Synthesiser – Modular PCB Design
+  dates: Sep 2025 – Nov 2025
+  sort: 2025-11
+  context: Course Project, EE 322 – Analog and Mixed Signal Circuits
+  summary: A polyphonic synthesiser for the C major scale built from eight op-amp astable oscillators, on a hand-assembled two-layer PCB.
+  page: /projects/analog-music-synthesiser/
+  button: Read more →
+
+- section: Assignments
+  title: Getting Started with Google Earth Engine JS API
+  dates: February 23, 2025
+  sort: 2025-02
+  summary: Dive into the Google Earth Engine JS Interface! 🌏✨ An interactive platform that uses the JavaScript API for processing, analyzing, and visualizing geospatial data. 🛰️🗺️
+  about: This blog provides a brief introduction to the Google Earth Engine JavaScript API, covering its basic features and functionalities. It aims to offer a simplified overview of the platform, highlighting key concepts, code examples, and practical applications for geospatial data analysis and visualization. 🛰️🌏
+  about_label: About this guide
+  url: https://isha2120.github.io/Google-Earth-Engine-JS-API/google%20earth%20engine/introduction%20to%20the%20interface/2025/02/23/blog-eg.html
+  button: Explore the guide →

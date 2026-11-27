@@ -1,0 +1,47 @@
+---
+layout: default
+---
+
+<div class="home">
+
+  {%- for section in site.sections %}
+  {%- assign tiles = site.data.projects | where: "section", section | sort: "sort" | reverse %}
+  {%- if tiles.size > 0 %}
+  <section class="home-section">
+    <h2 class="home-section-title">{{ section }}</h2>
+
+    {%- for tile in tiles %}
+    <article class="post-tile">
+
+      <p class="post-tile-date">{{ tile.dates }}</p>
+
+      <h3 class="post-tile-title">{{ tile.title }}</h3>
+
+      {%- if tile.context %}
+      <p class="post-tile-context">{{ tile.context }}</p>
+      {%- endif %}
+
+      <p class="post-tile-text">{{ tile.summary }}</p>
+
+      {%- if tile.about %}
+      <details class="post-tile-about">
+        <summary>{{ tile.about_label | default: "About" }} ▾</summary>
+        <p>{{ tile.about }}</p>
+      </details>
+      {%- endif %}
+
+      <div class="post-tile-action">
+        {%- if tile.page %}
+        <a class="soft-button" href="{{ tile.page | relative_url }}">{{ tile.button | default: "Read more →" }}</a>
+        {%- else %}
+        <a class="soft-button" href="{{ tile.url }}">{{ tile.button | default: "Read more →" }}</a>
+        {%- endif %}
+      </div>
+
+    </article>
+    {%- endfor %}
+  </section>
+  {%- endif %}
+  {%- endfor %}
+
+</div>

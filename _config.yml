@@ -1,0 +1,16 @@
+# Site settings
+title: Ineesha Sankar
+description: >-
+  B.Tech student in IC Design and Technology at IIT Gandhinagar, working on
+  analog, mixed-signal and digital CMOS design.
+baseurl: ""
+url: "https://isha2120.github.io"
+
+# Build settings
+theme: minima
+
+# Homepage sections, in display order
+sections:
+  - Internships
+  - Projects
+  - Assignments
