@@ -13,11 +13,20 @@
   button: Read more →
 
 - section: Projects
+  title: Rail-to-Rail Input/Output CMOS Op Amp for a Low-Voltage Audio Driver (180 nm)
+  dates: Oct 2026 – Nov 2026
+  sort: 2026-11
+  context: Analog Devices (ADI) – IIT Gandhinagar Mentorship Program
+  summary: A constant-g<sub>m</sub> rail-to-rail input/output op amp at 1.8 V driving 2 kΩ and up to 100 pF, with 79.3 dB gain, 83.4° phase margin and 0.0048% THD.
+  page: /projects/rail-to-rail-op-amp/
+  button: Read more →
+
+- section: Projects
   title: Floating-Point SRAM Compute-in-Memory Macro (28 nm)
   dates: Oct 2026 – Nov 2026
   sort: 2026-11
   context: Prof. Joycee Mekie, IIT Gandhinagar
-  summary: Transistor-level replication of a 28 nm BF16 floating-point SRAM-CIM macro (IEEE TVLSI 2026), with 9T/10T shiftable bitcells and a 5-step MAC pipeline.
+  summary: Transistor-level replication of a 28 nm BF16 floating-point SRAM-CIM macro (Zhao et al., IEEE TVLSI 2026) with shiftable 9T/10T cell arrays, verified across PVT and up to 1 GHz.
   page: /projects/fp-sram-cim/
   button: Read more →
 
