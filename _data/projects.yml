@@ -31,6 +31,15 @@
   button: Read more →
 
 - section: Projects
+  title: Process Simulation of FinFET Devices and Planar NMOS
+  dates: Mar 2026 – Apr 2026
+  sort: 2026-04
+  context: ES 247 IC Fabrication Processes · Prof. Nihar R. Mohapatra
+  summary: Front-end process flows of a 200 nm planar NMOS and a 3D double-fin FinFET in Sentaurus Process Explorer, with metrology, spacer, fin-taper and epitaxy analysis.
+  page: /projects/finfet-process-simulation/
+  button: Read more →
+
+- section: Projects
   title: Closed-Loop Synchronous Buck Converter
   dates: Jan 2026 – Apr 2026
   sort: 2026-04
