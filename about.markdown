@@ -11,7 +11,7 @@ permalink: /about/
     Indian Institute of Technology Gandhinagar
   </div>
   <div class="about-intro-right">
-    <a href="mailto:ineesha.sankar@iitgn.ac.in">ineesha.sankar@iitgn.ac.in</a><br>
+    ineesha.sankar [at] iitgn [dot] ac [dot] in<br>
     <a href="https://github.com/isha2120">GitHub</a><br>
     <a href="https://www.linkedin.com/in/ineesha-sankar-117gn">LinkedIn</a>
   </div>
