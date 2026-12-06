@@ -8,6 +8,18 @@ url: "https://isha2120.github.io"
 
 # Build settings
 theme: minima
+plugins:
+  - jekyll-sitemap   # generates /sitemap.xml and /robots.txt for search engines
+  - jekyll-seo-tag   # adds title, description and author tags to every page
+
+# Search engine details used by jekyll-seo-tag
+author: Ineesha Sankar
+lang: en
+social:
+  name: Ineesha Sankar
+  links:
+    - https://github.com/isha2120
+    - https://www.linkedin.com/in/ineesha-sankar-117gn
 
 # Homepage sections, in display order
 sections:
