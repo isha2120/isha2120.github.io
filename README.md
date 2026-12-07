@@ -8,7 +8,7 @@ B.Tech 2024–2028, Integrated Circuit Design and Technology, Indian Institute o
 
 ## About
 
-Source code for my portfolio website, built with Jekyll (Minima theme) and GitHub Pages. For more about me, see the [More About Me](https://isha2120.github.io/about/) page.
+Source code for my portfolio website, built with Jekyll (Minima theme) and GitHub Pages. See the [More About Me](https://isha2120.github.io/about/) page to get to know me better!
 
 ## Projects
 
