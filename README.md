@@ -1,7 +1,9 @@
 # Ineesha Sankar
 
-🌐 Website: <https://isha2120.github.io/><br>
+🔗 Website: <https://isha2120.github.io/><br>
+
 💼 [LinkedIn](https://www.linkedin.com/in/ineesha-sankar-117gn) 
+
 ✉️ ineesha.sankar [at] iitgn [dot] ac [dot] in
 
 B.Tech 2024–2028, Integrated Circuit Design and Technology, Indian Institute of Technology Gandhinagar.
